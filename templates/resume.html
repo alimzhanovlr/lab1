@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Жанбота</h1>
+        <h2>Backend Developer</h2>
+
+        <section>
+            <h3>Навыки</h3>
+            <ul>
+                <li>Python, Go</li>
+                <li>HTTP, REST</li>
+                <li>Docker, Linux</li>
+                <li>PostgreSQL</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Опыт</h3>
+            <p>Разработка backend-сервисов, REST API, микросервисы.</p>
+        </section>
+
+        <section>
+            <h3>Системная информация</h3>
+            <p>User-Agent: {{ user_agent }}</p>
+            <p>Время на сервере: {{ server_time }}</p>
+        </section>
+
+        <a href="/about">Обо мне</a>
+    </div>
+</body>
+</html>
